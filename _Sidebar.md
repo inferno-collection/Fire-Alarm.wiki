@@ -1,0 +1,6 @@
+* [Home](https://github.com/inferno-collection/Fire-Alarm/wiki)
+* [Installation Guide](https://github.com/inferno-collection/Fire-Alarm/wiki/Installation-Guide)
+* [Tutorials](https://github.com/inferno-collection/Fire-Alarm/wiki/Tutorials)
+  * [How to use the control panel](https://github.com/inferno-collection/Fire-Alarm/wiki/How-to-use-the-control-panel)
+  * [Adding new manual call-points and control panels](https://github.com/inferno-collection/Fire-Alarm/wiki/Adding-new-manual-call-points-and-control-panels)
+  * [Resource Limitations](https://github.com/inferno-collection/Fire-Alarm/wiki/Resource-Limitations)
