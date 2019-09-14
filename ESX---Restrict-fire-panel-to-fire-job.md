@@ -28,10 +28,21 @@ if not FirePanel.Enabled and IsControlJustReleased(0, 38) then
 ```
 5. Replace it with this:
 ```lua
-if IsControlJustReleased(0, 38) and PlayerData.job ~= nil and PlayerData.job.name == "fire" and not FirePanel.Enabled then
+if IsControlJustReleased(0, 38) and PlayerData.job ~= nil and PlayerData.job.name == "fire" and then
+	if not FirePanel.Enabled then
 ```
-6. There is another IF statment like the one in step 4. further down, repeat for that statment as well.
-7. Enjoy!
+6. Find this section, near the middle:
+```lua
+					-- Send panel to server
+					TriggerServerEvent("Fire-Panel:OpenPanel", Panel)
+					-- Set enabled locally so it is not opened twice
+					FirePanel.Open = true
+				end
+			end
+		end
+```
+7. Add an extra `end`
+8. Enjoy!
 ***
 
 If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/Fire-Alarm/wiki), [create a new issue](https://github.com/inferno-collection/FireAlarm/issues/new), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
