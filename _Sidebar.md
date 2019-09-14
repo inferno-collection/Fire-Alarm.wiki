@@ -3,4 +3,5 @@
 * [Tutorials](https://github.com/inferno-collection/Fire-Alarm/wiki/Tutorials)
   * [How to use the control panel](https://github.com/inferno-collection/Fire-Alarm/wiki/How-to-use-the-control-panel)
   * [Adding new manual call-points and control panels](https://github.com/inferno-collection/Fire-Alarm/wiki/Adding-new-manual-call-points-and-control-panels)
+  * [ESX - Restrict fire panel to fire job](https://github.com/inferno-collection/Fire-Alarm/wiki/ESX---Restrict-fire-panel-to-fire-job)
 * [Resource Limitations](https://github.com/inferno-collection/Fire-Alarm/wiki/Resource-Limitations)
