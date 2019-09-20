@@ -6,7 +6,7 @@ When you first open a panel (when the alarm is not active), you will be greeted 
 
 ![Log in screen](https://i.ibb.co/KVCny6c/locked.png)
 
-Enter the 4 digit passcode configured in the `server.lua` file (if you are not the server owner, ask them for the passcode).
+Enter the 4 digit passcode configured per-panel in the `control-panels.json` file, or the default one in the `server.lua` file if one is not defined (if you are not the server owner, ask them for the passcode).
 
 ![Use the keypad to enter the passcode](https://i.ibb.co/dMNKnbN/395be11035e6578ab64833df2195d294017ec32f-2-690x277.png)
 
