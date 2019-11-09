@@ -1,7 +1,7 @@
 # How to add new manual call-points and control panels
 
 ***
-### BACK-UP YOUR JSON FILES BEFORE MAKE ANY CHANGES!
+### BACK-UP YOUR JSON FILES BEFORE MAKING ANY CHANGES!
 ***
 
 1. Start the `inferno-objects` resource, and stop the `inferno-fire-alarm` resource.
